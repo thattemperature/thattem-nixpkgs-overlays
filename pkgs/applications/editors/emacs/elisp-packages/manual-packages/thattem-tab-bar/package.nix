@@ -12,13 +12,13 @@
 melpaBuild {
 
   pname = "thattem-tab-bar";
-  version = "0-unstable-2026-11-06";
+  version = "0-unstable-2026-11-28";
 
   src = fetchFromGitHub {
     owner = "thattemperature";
     repo = "thattem-tab-bar";
-    rev = "453584270389a72d1a2da770c11d137ba5322d81";
-    hash = "sha256-lOUjVSCGwgD4BSZrrfE4spJG1rs69gzY54/hhACWfbs=";
+    rev = "8f33c456e08e90cf5c693b98b80997a72c1634ac";
+    hash = "sha256-342BiQcU/OhNV4+5ExrkRtO3j4JzV6vW7nJ0wCksjCw=";
   };
 
   packageRequires = [

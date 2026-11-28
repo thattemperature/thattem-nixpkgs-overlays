@@ -43,13 +43,13 @@
 melpaBuild {
 
   pname = "thattem-emacs-init";
-  version = "0-unstable-2026-09-16";
+  version = "0-unstable-2026-11-28";
 
   src = fetchFromGitHub {
     owner = "thattemperature";
     repo = "thattem-emacs-init";
-    rev = "18b3ebae92b49b4eb530154901c7a88e69463fd0";
-    hash = "sha256-3qD3LQZQKGdYspP1WTeWTvfesepcK3li61qUVpt2p2U=";
+    rev = "83a57281e9522221df20ed46a450fdaf7028b6bb";
+    hash = "sha256-kU77JlPaQTWKK98v9N+o/LQ4aLKqTa5qNHuIBy1127A=";
   };
 
   packageRequires = [

@@ -11,13 +11,13 @@
 melpaBuild {
 
   pname = "thattem-window-actions";
-  version = "0-unstable-2026-09-24";
+  version = "0-unstable-2026-11-28";
 
   src = fetchFromGitHub {
     owner = "thattemperature";
     repo = "thattem-window-actions";
-    rev = "b6dcaf7f7ae5e8018de7635d79d2b824d306daac";
-    hash = "sha256-1oeirM64j2WJPiXCnSD8ispdkt43PXMO4wY4FYNrWFY=";
+    rev = "16c64b08a901f8c3722598cb813b90a06c866194";
+    hash = "sha256-PxHsC1MCl2/JJFrjKcyKS/+C9G3lV/QnV7ELspP2zyo=";
   };
 
   packageRequires = [
