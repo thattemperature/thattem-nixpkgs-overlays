@@ -7,13 +7,13 @@
 stdenvNoCC.mkDerivation rec {
 
   pname = "hermes-plugin-honcho";
-  version = "3.7.0";
+  version = "3.8.0";
 
   src = fetchFromGitHub {
     owner = "plastic-labs";
     repo = "honcho";
     rev = "v${version}";
-    hash = "sha256-TNdiH0WCIUXj6k21Ao/vePtxJ4O30XR+m9EN8XsmuSI=";
+    hash = "sha256-CKpj7sXCgiZMRg4d3df15xUOrONQ8AmxNhevMI2NYFI=";
   };
 
   strictDeps = true;
