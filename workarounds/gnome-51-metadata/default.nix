@@ -13,11 +13,6 @@ final: prev:
 
     });
 
-    transparent-window-moving = prev.gnomeExtensions.transparent-window-moving.overrideAttrs (old: {
-      patches = prev.lib.unique ((old.patches or [ ]) ++ [ ./gnome-51.patch ]);
-
-    });
-
   };
 
 }
