@@ -13,13 +13,13 @@
 
 buildPythonPackage rec {
   pname = "honcho-ai";
-  version = "2.11.0";
+  version = "2.12.0";
   pyproject = true;
 
   src = fetchPypi {
     pname = "honcho_ai";
     inherit version;
-    hash = "sha256-yuYnMz1avj04ykVTDwQnzBB07Qsg5ctsGZeksC2PGi4=";
+    hash = "sha256-LilTc7awLkIzKevoYxc6YLRf8ksYE94qXepYxxXXzw4=";
   };
 
   build-system = [
